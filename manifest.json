@@ -1,0 +1,9 @@
+{
+  "name": "Uppercase Converter",
+  "version": "1.0",
+  "description": "Transforms text into uppercase",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "manifest_version": 3
+}
